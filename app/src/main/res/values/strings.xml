@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">CrusadeKeep</string>
+    <string name="title_play">Mainkan</string>
+    <string name="title_continue">Lanjutkan</string>
+    <string name="title_new_game">Kerajaan Baru</string>
+    <string name="tab_build">Bangun</string>
+    <string name="tab_army">Pasukan</string>
+    <string name="tab_market">Pasar</string>
+    <string name="btn_start_wave">Serbuan!</string>
+    <string name="btn_upgrade">Tingkatkan</string>
+    <string name="btn_repair">Perbaiki</string>
+    <string name="btn_demolish">Hancurkan</string>
+    <string name="btn_close">Tutup</string>
+    <string name="btn_retry">Bangun Ulang</string>
+    <string name="cd_center_camera">Pusatkan ke kastil</string>
+    <string name="cd_speed_toggle">Ubah kecepatan simulasi</string>
+    <string name="cd_sound_toggle">Suara efek</string>
+    <string name="cd_pause_menu">Menu jeda</string>
+</resources>
